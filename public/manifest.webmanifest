@@ -1,0 +1,18 @@
+{
+  "name": "関西チャリ鉄ナビ",
+  "short_name": "チャリ鉄ナビ",
+  "description": "自転車60分圏の駅×駐輪場代×時給換算で関西の最強コスパ・タイパ鉄道ルートを検索",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
